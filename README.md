@@ -21,7 +21,7 @@ The short version:
 
 ## What this index lists
 
-This index carries plugins in the Safe and Unofficial-interfaces tiers: extensions a reasonable viewer can run without putting their Twitch account at risk. Plugins that automate watching or claiming, or change how ads are delivered, are not accepted here regardless of quality; the app supports adding third-party sources for anything outside this index's policy.
+The official index lists a focused, curated set of extensions kept to a consistent quality bar. Heavier or more specialized add-ons (background automation, for example) are distributed through community sources instead, which anyone can run and which StreamNook lets you add. The plugin system uses the same signed-index format everywhere.
 
 ## Repository layout
 

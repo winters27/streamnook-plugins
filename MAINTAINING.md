@@ -33,7 +33,7 @@ Commit `index.json` and `index.json.minisig` together. The app rejects an index 
 - Download the artifact, verify the hash and the signature against the entry's public key.
 - Unpack and read the manifest: id, version, and tier must match the entry exactly.
 - Sanity-check the declared capabilities against what the plugin plausibly does. `network = "none"` with networking code visible in the artifact is an automatic reject.
-- Tier policy: this index lists tiers A and B only. Anything that automates watching or claiming, or alters ad delivery, is tier C by definition and does not merge.
+- Scope: this index lists the curated A and B tiers. Heavier or specialized add-ons (background automation, for example) are tier C and belong in community sources, not this index.
 - Namespace: reject third-party entries under `app.streamnook.*`.
 - For an update to an existing entry: same author key as pinned by prior releases, or a rotation proof per the spec's SIGNING.md (old key listed in `previous_pubkeys`, second signature file by the old key).
 

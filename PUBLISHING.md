@@ -119,6 +119,6 @@ Before an entry merges, review checks that:
 
 Ship a new version by uploading a new signed zip and opening a pull request that bumps `version`, `artifact`, and `updated_at` in your entry. Sign with the same key; a key change without a rotation proof blocks updates for everyone who has your plugin installed (the spec's SIGNING.md covers rotation).
 
-## What this index does not accept
+## Scope of this index
 
-Plugins that automate watching or claiming, or that alter ad delivery, are outside this index's policy and are not accepted regardless of implementation quality. The plugin system itself supports third-party sources with the same signed-index format, run by whoever chooses to operate them.
+The official index lists a focused, curated set of extensions. Heavier or more specialized add-ons (background automation, for example) are distributed through community sources instead. The plugin system uses the same signed-index format everywhere, so anyone can publish and run a source.
